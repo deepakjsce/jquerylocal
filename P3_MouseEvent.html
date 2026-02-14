@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Click Example</title>
+</head>
+<body>
+
+<div id="box" class="test">
+    <h2>Test Box</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+</div>
+
+<script src="jquery.js"></script>
+<script>
+    $(document).ready(function(){
+        $('#box').click(function(){
+            $('#box').css('background-color','green');
+            var a=$('#box').html();
+            console.log(a);
+        });
+    });
+</script>
+
+</body>
+</html>
